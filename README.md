@@ -41,3 +41,7 @@ Nothing in this repository builds or runs on its own: the TypeScript needs `pdfj
 5. **Results are tags.** Findings come back as `#hashtags` for the `.PEAK` / search index rather than as a new schema (`docx_plugin.rs`).
 
 Against the soft-app doctrine (`APK:Documentation/🏛Philosophy/Soft Apps/`): this folder declares a display but holds no entry point (Law 1), and its files are second copies of Scanalyzer source (Law 3).
+
+<!-- wiki:smoke -->
+**Smoke test** — ✅ PASS 1/1 since 2026-10-30 12:51 EDT — [results](Documentation/%F0%9F%A7%A9Manual%20and%20Artifacts/SMOKE.md)
+<!-- /wiki:smoke -->
