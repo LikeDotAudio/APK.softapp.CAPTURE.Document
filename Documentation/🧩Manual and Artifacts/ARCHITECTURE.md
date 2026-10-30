@@ -1,17 +1,18 @@
 # Architecture — CAPTURE.Document
 
 ## Use
-There is nothing to open here. The functions run inside Scanalyzer:
-- **In the browser** — Scanalyzer's inspector and document modal (`Web_Front/src/shell/inspector/`, `Web_Front/src/shell/overlays/docModal.ts`) call `documentBreakout.ts` to show a DOCX's embedded images or a PDF's pages.
-- **On the command line / graphics-suite server** — `graphics_suite_rs` (binary `apkaudio_graphics_suite`) calls `DocxPlugin` from `file_sorter.rs` while indexing a folder, and `WordAnalyzer::analyze_text` from `main.rs` (lines 175, 217).
+There is nothing to build or run here. The functions this repository used to copy run inside the Scanalyzer:
+
+| Was here | Lives at (under `PODS/POD.THIN/Softapps/`) | How it runs |
+|---|---|---|
+| `documentBreakout.ts` | [`SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front/src/documentBreakout.ts`](../../../../SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front/src/documentBreakout.ts) | bundled into the Scanalyzer web app (`npm run build` in `Web_Front`) |
+| `docx_plugin.rs` | [`SCANALYZER_SUITE/SCANALYZER.Like.audio/graphics_suite_rs/src/plugins/docx_plugin.rs`](../../../../SCANALYZER_SUITE/SCANALYZER.Like.audio/graphics_suite_rs/src/plugins/docx_plugin.rs) | compiled into `apkaudio_graphics_suite` (`cargo build` / `cargo test` in `graphics_suite_rs`; server default `127.0.0.1:26303`) |
+| `word_analyzer.rs` | [`SCANALYZER_SUITE/SCANALYZER.Like.audio/graphics_suite_rs/src/word_analyzer.rs`](../../../../SCANALYZER_SUITE/SCANALYZER.Like.audio/graphics_suite_rs/src/word_analyzer.rs) | compiled into `apkaudio_graphics_suite` (`cargo build` / `cargo test` in `graphics_suite_rs`; server default `127.0.0.1:26303`) |
 
 ## Files
-| File here | Original in Scanalyzer | Entry points |
-|---|---|---|
-| `documentBreakout.ts` | `Web_Front/src/documentBreakout.ts` | `extractDocxImages(file)` — JSZip, every `word/media/*` as a data-URL image with its size; `extractPdfPagesAsImages(file, maxPages = 20)` — PDF.js (worker from cdnjs), scale 1.5, PNG data URLs. |
-| `docx_plugin.rs` | `graphics_suite_rs/src/plugins/docx_plugin.rs` | `DocxPlugin::parse_file(path, ext)`, `parse_bytes(body, ext)` → `DocxMetadata` (word and paragraph counts, 500-char snippet, `dc:title`, `dc:creator`, tags). Legacy `.doc` is identified and tagged only. |
-| `word_analyzer.rs` | `graphics_suite_rs/src/word_analyzer.rs` | `WordAnalyzer::analyze_text(text)` → totals, top 25 words, up to 15 model/part codes (tokens with a digit, ≥ 3 chars), up to 15 project names (alphabetic, ≥ 4 chars), after a stop-word filter. |
-| `display.json` | — | Launch-grid manifest (Scanalyzer `1 · Scan`, stage 10); no `app`. |
+| File | What it is |
+|---|---|
+| `display.json` | Launch-grid manifest (Scanalyzer `1 · Scan`, stage 10); no `app`. Topic `APK.audio/Gui/Display/SCANALIZER_Extractor_Document`, on which nothing publishes. |
+| `README.md` | The pointer. |
 
-## Dependencies
-TypeScript: `pdfjs-dist`, `jszip` from Scanalyzer `Web_Front/package.json`. Rust: `serde`, `zip` from `graphics_suite_rs/Cargo.toml`. Nothing here compiles on its own. Also reachable as the symlink `SCANALYZER.Like.audio/01_CAPTURES/CAPTURE.Document`.
+Also reachable as the symlink `SCANALYZER.Like.audio/01_CAPTURES/CAPTURE.Document`.
