@@ -12,4 +12,4 @@ Is `CAPTURE.Document` deployed? Written by `.apk.scripts/smoke.py` from the modu
 
 Re-run: `python3 .apk.scripts/smoke.py PODS/POD.THIN/Softapps/CAPTURE/CAPTURE.Document`
 
-<!-- smoke:sig b330cb3a127b since 2026-10-30 12:51 EDT -->
+<!-- smoke:sig 0f6cf23d9dba since 2026-10-30 12:51 EDT -->
