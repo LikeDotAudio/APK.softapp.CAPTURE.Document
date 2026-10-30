@@ -9,6 +9,6 @@ None in this repo: no build file, no tests, no CI. The code is built where the o
 - The files themselves are copied with the Softapps tree into WEB.Frontend-Assets and Storage-Portal (`DATABASE.server.SQL`) images and uploaded to `https://apk.audio/APK:Softapps/CAPTURE/CAPTURE.Document/` as source; nothing loads them from there.
 
 ## Not automated
-Keeping these copies identical to the Scanalyzer originals; any test of the extractors; building the graphics-suite binary.
+Keeping these copies identical (`SCANALYZER.Like.audio/01_CAPTURES/sync_copies.py --check` (run by the root `scanalyzer.yml`) fails on any drift from the Scanalyzer originals; `--write` copies them over); any test of the extractors; building the graphics-suite binary.
 
 Repository: `https://github.com/LikeDotAudio/APK.softapp.CAPTURE.Document`

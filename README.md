@@ -20,7 +20,7 @@ Three source files, no build file. Each is a byte-identical copy of a file that 
 | `docx_plugin.rs` | `graphics_suite_rs/src/plugins/docx_plugin.rs` (called by `file_sorter.rs`) | `DocxPlugin::parse_file(path, ext)` / `parse_bytes(body, ext)`: for OpenXML (`PK` header) reads `word/document.xml` (word count, `<w:p` paragraph count, 500-char text snippet) and `docProps/core.xml` (`dc:title`, `dc:creator`); a legacy OLE `.doc` is identified and tagged only. Returns `DocxMetadata` with `#ms_word`, `#docx_document`, `#word_count_<n>`… tags. |
 | `word_analyzer.rs` | `graphics_suite_rs/src/word_analyzer.rs` (called by `graphics_suite_rs/src/main.rs`) | `WordAnalyzer::analyze_text(text)`: lower-cases and tokenises (splitting on `_` and `-` too), drops a small stop-word list, and reports totals, the 25 most frequent words, up to 15 model/part codes (tokens with a digit, ≥3 chars) and up to 15 candidate project names (alphabetic, ≥4 chars). |
 
-Nothing in this repository builds or runs on its own: the TypeScript needs `pdfjs-dist` and `jszip` from the Scanalyzer `Web_Front` package, the Rust needs `serde` and `zip` from `graphics_suite_rs/Cargo.toml`. To change behaviour, edit the Scanalyzer copies.
+Nothing in this repository builds or runs on its own: the TypeScript needs `pdfjs-dist` and `jszip` from the Scanalyzer `Web_Front` package, the Rust needs `serde` and `zip` from `graphics_suite_rs/Cargo.toml`. To change behaviour, edit the Scanalyzer copies, then run `python3 01_CAPTURES/sync_copies.py --write` there (the root `scanalyzer.yml` runs `--check`).
 
 `display.json` declares the window topic `APK.audio/Gui/Display/SCANALIZER_Extractor_Document` and no `app`; none of these files publishes on the bus.
 

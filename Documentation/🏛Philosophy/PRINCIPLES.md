@@ -12,5 +12,5 @@ The three files here are byte-identical copies of Scanalyzer source (`SCANALYZER
 
 ## Where it falls short
 - Soft Apps Law 1: `display.json` declares a display with no `app` — the folder is not an entry point.
-- Soft Apps Law 3: the files are second copies; nothing checks they stay identical to the Scanalyzer originals (checked identical with `cmp` on 2026-10-30).
+- Soft Apps Law 3: the files are second copies; `SCANALYZER.Like.audio/01_CAPTURES/sync_copies.py --check` (run by the root `scanalyzer.yml`) fails on any drift from the Scanalyzer originals; `--write` copies them over.
 - `display.json` declares `APK.audio/Gui/Display/SCANALIZER_Extractor_Document`; nothing publishes on it.
