@@ -12,12 +12,11 @@ Sampled: every tracked file (`display.json`, README).
 | Talks to | How (topic / endpoint / file / import) | Relationship |
 |---|---|---|
 | OS launch grid (WEB.OsApi walker) | `display.json` with `"route": "#/scanalyzer"` — a launcher pointer that opens the OS Scanalyzer window | Conformist |
-| SCANALYZER.Like.audio | README links to `Web_Front/src/documentBreakout.ts`, `graphics_suite_rs/src/{plugins/docx_plugin.rs,word_analyzer.rs}`; Scanalyzer symlinks `01_CAPTURES/CAPTURE.Document` to this folder (removal handed off) | — (pointer; symlinked into) |
 
 ## Scorecard
 | Category | Score (0–3) | Finding |
 |---|---|---|
-| Coupling & Cohesion | 2 | Owns no behaviour by design (a launcher alias). Only tie left is Scanalyzer's inbound symlink (handoff filed). |
+| Coupling & Cohesion | 3 | No code, and no other repo reaches into this folder any more (Scanalyzer's symlink removed, 1dc4f43). |
 | Boundary Integrity | 3 | Nothing to wrap. |
 | Duplication Control | 3 | One source of truth in Scanalyzer. |
 | Testing & Contracts | 3 | Nothing executable; `display.json` names only a live route. |
@@ -26,4 +25,3 @@ Score key: 3 meets the standard · 2 minor gaps · 1 significant gaps · 0 absen
 
 ## Findings
 1. **Good — single source.** The [README](../../README.md) explains the copies drifted twice and points at the originals; nothing is duplicated now.
-2. **Inbound symlink — waiting on SCANALYZER.Like.audio (handoff filed).** `SCANALYZER.Like.audio/01_CAPTURES/CAPTURE.Document` still links this folder in. This repo's side is done (README/ARCHITECTURE name it as Scanalyzer's to drop, the end state is recorded); the link itself is Scanalyzer's change.
