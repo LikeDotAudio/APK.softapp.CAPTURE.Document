@@ -11,9 +11,9 @@ Until 2026-10-30 this repository held byte-identical copies of Scanalyzer source
 
 | Was here | Lives at | How it runs |
 |---|---|---|
-| `documentBreakout.ts` | [`SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front/src/documentBreakout.ts`](../../SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front/src/documentBreakout.ts) | bundled into the Scanalyzer web app (`npm run build` in `Web_Front`) |
-| `docx_plugin.rs` | [`SCANALYZER_SUITE/SCANALYZER.Like.audio/graphics_suite_rs/src/plugins/docx_plugin.rs`](../../SCANALYZER_SUITE/SCANALYZER.Like.audio/graphics_suite_rs/src/plugins/docx_plugin.rs) | compiled into `apkaudio_graphics_suite` (`cargo build` / `cargo test` in `graphics_suite_rs`; server default `127.0.0.1:26303`) |
-| `word_analyzer.rs` | [`SCANALYZER_SUITE/SCANALYZER.Like.audio/graphics_suite_rs/src/word_analyzer.rs`](../../SCANALYZER_SUITE/SCANALYZER.Like.audio/graphics_suite_rs/src/word_analyzer.rs) | compiled into `apkaudio_graphics_suite` (`cargo build` / `cargo test` in `graphics_suite_rs`; server default `127.0.0.1:26303`) |
+| `documentBreakout.ts` | retired: deleted with the old Scanalyzer web shell (SCANALYZER.Like.audio `5532d3c`) | not in any build |
+| `docx_plugin.rs` | [`SCANALYZER_SUITE/SCANALYZER.Like.audio/graphics_suite_rs/lib/plugins/docx_plugin.rs`](../../SCANALYZER_SUITE/SCANALYZER.Like.audio/graphics_suite_rs/lib/plugins/docx_plugin.rs) | compiled into `apkaudio_graphics_suite` (`cargo build` / `cargo test` in `graphics_suite_rs`; server default `127.0.0.1:26303`) |
+| `word_analyzer.rs` | [`SCANALYZER_SUITE/SCANALYZER.Like.audio/graphics_suite_rs/lib/word_analyzer.rs`](../../SCANALYZER_SUITE/SCANALYZER.Like.audio/graphics_suite_rs/lib/word_analyzer.rs) | compiled into `apkaudio_graphics_suite` (`cargo build` / `cargo test` in `graphics_suite_rs`; server default `127.0.0.1:26303`) |
 
 ### What is still here
 | File | What it is |
@@ -29,6 +29,12 @@ This repo stays as a **launcher alias**: one `display.json` with a `route` into 
 
 ## 📚 Documentation
 The wiki — principles, architecture, delivery — starts at [Documentation/README.md](Documentation/README.md).
+
+## Manual and references
+* [User manual](Documentation/%F0%9F%A7%A9Manual%20and%20Artifacts/MANUAL.md)
+* [Contracts](Documentation/%F0%9F%A4%9DStandards%20and%20Protocols/CONTRACTS.md)
+* [Character of the code](Documentation/%F0%9F%8F%9BPhilosophy/CHARACTER.md)
+* [Development ideas](Documentation/%F0%9F%92%A1Notes%20and%20Ideas/DEVELOPMENT-IDEAS.md)
 
 <!-- wiki:smoke -->
 **Smoke test** — ✅ PASS 1/1 since 2026-10-30 12:51 EDT — [results](Documentation/%F0%9F%A7%A9Manual%20and%20Artifacts/SMOKE.md)

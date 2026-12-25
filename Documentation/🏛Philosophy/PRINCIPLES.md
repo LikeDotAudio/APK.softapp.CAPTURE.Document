@@ -9,4 +9,5 @@ Ecosystem rules live in the APK.audio root's `Documentation/🏛Philosophy/` (So
 The principles of the code itself are kept where the code is: `SCANALYZER_SUITE/SCANALYZER.Like.audio/` (its own wiki).
 
 ## Where it falls short
-Nothing open in this repo. Soft Apps Law 1 (a folder is an entry point) is met the launcher-pointer way (PLAN-3415.01): `display.json` carries `"route": "#/scanalyzer"`, so the tile opens the OS window that runs the code rather than an empty folder. A manifest names only live endpoints — no `topic` nothing publishes.
+The tile still says that the document breakout runs in the Scanalyzer file inspector. The web app has no caller of that server route.
+Nothing else is open in this repo. Soft Apps Law 1 (a folder is an entry point) is met the launcher-pointer way (PLAN-3415.01): `display.json` carries `"route": "#/scanalyzer"`, so the tile opens the OS window that runs the code rather than an empty folder. A manifest names only live endpoints — no `topic` nothing publishes.
