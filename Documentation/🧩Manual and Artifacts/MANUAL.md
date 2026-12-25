@@ -7,7 +7,7 @@ The tile **Document & Word Extractor** opens the Scanalyzer window of the OS. Th
 
 ![The Scanalyzer application](../%F0%9F%93%B8Shots/scanalyzer.png)
 
-*The Scanalyzer web application, which the window frames. No folder is scanned yet.*
+*The Scanalyzer web application, which the window frames. There is no scanned folder yet.*
 
 ## Before you start
 * Use a current Chrome or Edge browser.
@@ -27,7 +27,7 @@ The Scanalyzer has the tabs SCANALYZE, SONG, DEVICES, 3D, 4D, 2D, Examiner, Favo
 3. Open the tab that you need.
 4. See the Scanalyzer documentation for each tab.
 
-**CAUTION:** The notice on the screen says small `.PEAK` files are written beside your audio files.
+**CAUTION:** The notice on the screen says that the application writes small `.PEAK` files beside your audio files.
 
 ## Troubleshooting
 | Problem | Cause | Action |
